@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<index>
+    <info>
+        <name>Pirate Campaign Compendium</name>
+        <update version="0.0.1">
+            <file name="pirate-campaign-compendium.index" url="http://raw.githubusercontent.com/KaijaPe/AuroraUCAO/refs/heads/main/supplements/pirate-campaign-compendium.index" />
+        </update>
+    </info>
+    <files>
+        <file name="Spells.xml" url="https://raw.githubusercontent.com/KaijaPe/AuroraUCAO/refs/heads/main/supplements/pirate-campaign-compendium/Spells.xml" />
+    </files>
+</index>

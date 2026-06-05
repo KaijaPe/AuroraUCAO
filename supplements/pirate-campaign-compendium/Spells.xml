@@ -1,0 +1,29 @@
+<elements>
+	    <info>
+		    <name>Spells</name>
+		    <description>Spells from the Pirate Campaign Compendium.</description>
+		    <author url="https://store.paizo.com/pirate-campaign-compendium-5e-pdf/">Legendary Games</author>
+		    <update version="0.0.2">
+		    	<file name="Spells.xml" url="https://raw.githubusercontent.com/KaijaPe/AuroraUCAO/refs/heads/main/supplements/pirate-campaign-compendium/Spells.xml" />
+		    </update>
+	    </info>
+    <element name="Hydraulic Push" type="Spell" source="Pirate Campaign Compendium" id="ID_LG_PCC_SPELL_HYDRAULIC_PUSH">
+        <supports>Warlock, Spell Saving Throw, Ranged</supports>
+        <description>
+            <p>You call forth a quick blast of water that knocks over and soaks one creature or 5 ft. square. An affected creature must make a Dexterity saving throw or be knocked prone. Hydraulic push extinguishes any normal fires on a creature, object, or in the targeted square. Magical fires are unaffected.</p>
+        </description>
+        <setters>
+            <set name="keywords">dexterity, prone, save</set>
+            <set name="level">0</set>
+            <set name="school">Conjuration</set>
+            <set name="time">1 Action</set>
+            <set name="range">30 feet</set>
+            <set name="duration">Instantaneous</set>
+            <set name="hasVerbalComponent">true</set>
+            <set name="hasSomaticComponent">true</set>
+            <set name="hasMaterialComponent">false</set>
+            <set name="isConcentration">false</set>
+            <set name="isRitual">false</set>
+        </setters>
+    </element>
+</elements>
